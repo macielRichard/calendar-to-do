@@ -1,0 +1,115 @@
+/* --- RESET --- */
+* {
+    box-sizing: border-box !important;
+}
+
+body.dark-mode {
+    background-color: #121212 !important; /* Um pouco mais escuro para contraste */
+    color: #f8f9fa !important;
+}
+
+/* --- TEMA ESCURO PARA COMPONENTES BOOTSTRAP --- */
+body.dark-mode .card, 
+body.dark-mode .modal-content {
+    background-color: #1e1e1e !important;
+    color: #f8f9fa !important;
+    border: 1px solid #333 !important;
+}
+
+/* Ajuste nos Selects e Inputs no Modo Escuro */
+body.dark-mode .form-select,
+body.dark-mode .form-control,
+body.dark-mode .bg-light {
+    background-color: #2b2b2b !important;
+    color: #fff !important;
+    border-color: #444 !important;
+}
+
+/* Força a setinha do select a ficar branca no dark mode */
+body.dark-mode .form-select {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
+/* --- GRID DO CALENDÁRIO --- */
+.calendar-weekdays, .calendar-grid {
+    display: flex !important;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.calendar-weekdays div, .day {
+    width: 14.2857% !important; 
+    flex-shrink: 0;
+}
+
+.calendar-weekdays div {
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #adb5bd;
+    padding: 10px 0;
+}
+
+.day {
+    aspect-ratio: 1 / 1;
+    background-color: #fff;
+    border: 0.5px solid #eee;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    transition: background 0.2s;
+}
+
+body.dark-mode .day {
+    background-color: #252525 !important;
+    border-color: #333 !important;
+    color: #fff !important;
+}
+
+.day:hover {
+    background-color: #f8f9fa;
+    outline: 2px solid #0d6efd;
+    z-index: 5;
+}
+
+body.dark-mode .day:hover { 
+    background-color: #333 !important; 
+}
+
+/* Indicador de Tarefa */
+.day.border-primary {
+    border-bottom: 4px solid #0d6efd !important;
+}
+
+/* --- ESTILO DOS SELECTS --- */
+select.form-select-sm {
+    cursor: pointer;
+    border-radius: 8px !important;
+    padding-right: 25px !important;
+}
+
+/* --- BOTÃO TEMA --- */
+.theme-fab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+    z-index: 1000;
+}
+
+/* Ajuste para as tarefas no modal não ficarem brancas no escuro */
+body.dark-mode .task-item {
+    background-color: #2b2b2b !important;
+    color: #fff !important;
+    border: 1px solid #444 !important;
+}
